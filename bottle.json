@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Aquafina",
+    "capacity": 500,
+    "material": "Plastic",
+    "price": 0.99,
+    "weight": 20,
+    "duration": 0,
+    "usage": "Normal water only",
+    "image": "https://example.com/images/aquafina.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Kinley",
+    "capacity": 1000,
+    "material": "Plastic",
+    "price": 1.49,
+    "weight": 35,
+    "duration": 0,
+    "usage": "Normal water only",
+    "image": "https://example.com/images/kinley.jpg"
+  },
+  {
+    "id": 3,
+    "name": "S'well Stainless Steel",
+    "capacity": 750,
+    "material": "Stainless Steel",
+    "price": 29.99,
+    "weight": 300,
+    "duration": 24,
+    "usage": "Can hold both cold and hot drinks",
+    "image": "https://example.com/images/swell.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Milton Thermosteel",
+    "capacity": 1200,
+    "material": "Metal",
+    "price": 19.99,
+    "weight": 500,
+    "duration": 18,
+    "usage": "Can hold both cold and hot drinks",
+    "image": "https://example.com/images/milton.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Tupperware Eco Bottle",
+    "capacity": 1000,
+    "material": "Plastic (BPA-free)",
+    "price": 9.99,
+    "weight": 150,
+    "duration": 2,
+    "usage": "Suitable for normal water and cold drinks",
+    "image": "https://example.com/images/tupperware.jpg"
+  }
+]
